@@ -1,5 +1,5 @@
 Welcome to the android_kernel_samsung_exynos9610_mint wiki!  
-## For this wiki we assume that my remote repository is called origin and upstream repository it's called TenSeventy7
+# For this wiki we assume that my remote repository is called origin and upstream repository it's called TenSeventy7
 
 This is a step by step guide to build los19.0 and kernel Mint-Beta too  
 1.  fork repository https://github.com/FreshROMs/android_kernel_samsung_exynos9610_mint.git  
