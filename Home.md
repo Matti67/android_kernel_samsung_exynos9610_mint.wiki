@@ -9,4 +9,6 @@ This is a step by step guide to build los19.0 and kernel Mint-Beta too
 + git branch abranch upstream/abranch  
 + git checkout abranch
 + git merge upstream/master
-5.  git push -u origin abranch
+5.  git push -u origin abranch  
+6.  git log --graph --all --decorate --oneline --source  
+7.  gitk --all
