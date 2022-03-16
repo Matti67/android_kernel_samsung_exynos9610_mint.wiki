@@ -7,5 +7,6 @@ This is a step by step guide to build los19.0 and kernel Mint-Beta too
 3.  git fetch TenSeventy --all --tags  
 4.  To push new repository to origin : For that, you need to make a local branch based on any upstream branch you want to push to origin:  
 + git branch abranch upstream/abranch  
-+ git push -u origin abranch   
-5.  
++ git checkout abranch
++ git merge upstream/master
+5.  git push -u origin abranch
