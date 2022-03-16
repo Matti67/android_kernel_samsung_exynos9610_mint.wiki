@@ -4,9 +4,8 @@ Welcome to the android_kernel_samsung_exynos9610_mint wiki!
 This is a step by step guide to build los19.0 and kernel Mint-Beta too  
 1.  fork repository https://github.com/FreshROMs/android_kernel_samsung_exynos9610_mint.git  
 2.  git remote add TenSeventy7  https://github.com/FreshROMs/android_kernel_samsung_exynos9610_mint.git  
-2.  git fetch TenSeventy --all --tags  
-push new repository to originFor that, you need to make a local branch based on any upstream branch you want to push to origin:
-
-git branch abranch upstream/abranch
-gut push -u origin abranch 
-3.  
+3.  git fetch TenSeventy --all --tags  
+4.  To push new repository to origin : For that, you need to make a local branch based on any upstream branch you want to push to origin:  
++ git branch abranch upstream/abranch  
++ git push -u origin abranch   
+5.  
